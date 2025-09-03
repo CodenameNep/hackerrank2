@@ -1,0 +1,19 @@
+function bonAppetit(bill, k, b) {
+    // Write your code here
+    let count = 0;
+    let atual = 0;
+    
+    for(let i=0; i<bill.length; i++){
+        count += bill[i];
+    }
+    count = count - bill[k];
+    
+    atual = count/2
+    
+    if(atual === b){
+        console.log("Bon Appetit")
+    }
+    else{
+        console.log(b - atual)
+    }
+}
